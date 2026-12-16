@@ -1,0 +1,49 @@
+name: Feature request
+description: Propose a new capability, workflow improvement, or design change.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Scope and prerequisites
+
+        Use this form to propose nontrivial features or architectural changes and align on scope before writing code.
+
+        - **Small fixes:** Small typo, wording, or documentation fixes do not need an issue first; you can open a focused pull request directly.
+        - **Before opening:** Search existing issues and check the repository's local docs to see if the idea is already discussed or out of scope.
+        - **Triage:** This form supports scope discussion and triage. Opening a request does not imply automatic approval or automated processing.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Describe the specific limitation, gap, or friction you hit today. Include the smallest concrete example that illustrates it.
+      placeholder: "e.g., Running `tool export` always writes to stdout, which breaks when a caller needs atomic file output."
+    validations:
+      required: true
+
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Use case
+      description: Who encounters this problem, in what workflow or environment, and what outcome do they need?
+      placeholder: "e.g., Packaging scripts running in CI need to write an artifact file without leaving partial output on failure."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution (optional)
+      description: If you have a specific approach in mind, describe the smallest useful change and any constraints or trade-offs.
+      placeholder: "e.g., Add an `--output <path>` flag that writes to a temporary file in the same directory and renames on success."
+    validations:
+      required: false
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered (optional)
+      description: List workarounds or alternative designs you considered and why they fall short.
+      placeholder: "e.g., Shell redirection (`> file.tmp && mv file.tmp file`) works in bash but is easy to get wrong across callers."
+    validations:
+      required: false

@@ -1,0 +1,90 @@
+name: Bug report
+description: Report a reproducible bug in a lost-in-the repository.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Scope and prerequisites
+
+        Use this form for reproducible bugs in `lost-in-the` repositories.
+
+        - **Security issues:** Do not report vulnerabilities in a public issue. Use the affected repository's **Security** tab (**Report a vulnerability**) first, or the organization fallback linked on the issue chooser.
+        - **Before opening:** Search existing issues and check the repository's own README or docs to see if the behavior is already documented or tracked.
+        - **Privacy:** Redact tokens, secrets, hostnames, and personal data before posting.
+        - **Triage:** This form helps maintainers reproduce and triage reports. Submitting it does not trigger automated fixes or guarantee a specific timeline.
+
+  - type: input
+    id: repository
+    attributes:
+      label: Product / repository name
+      description: Which repository or tool has the bug?
+      placeholder: "e.g., lost-in-the/<repo-name>"
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Product version or commit, and install method
+      description: Include the exact release or commit AND how you installed or built it.
+      placeholder: "e.g., v1.2.3 via Homebrew, or commit a1b2c3d built from source"
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: OS, version, and architecture
+      description: Operating system, version, and CPU architecture where the bug occurs.
+      placeholder: "e.g., Ubuntu 24.04 x86_64, or macOS 15.2 arm64"
+    validations:
+      required: true
+
+  - type: input
+    id: runtime
+    attributes:
+      label: Runtime and tool versions
+      description: Relevant language runtimes, compilers, shells, or CLI tools involved.
+      placeholder: "e.g., Python 3.12.4, Git 2.45.1, Node 22.6.0 (or 'None' if not applicable)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Minimal reproducible steps
+      description: Provide the smallest self-contained sequence of commands or actions that reproduces the issue.
+      placeholder: |
+        1. Run `tool init --sample`
+        2. Run `tool check sample.conf`
+        3. Observe exit code 2
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+      description: What you expected to happen instead.
+      placeholder: "e.g., `tool check sample.conf` exits 0 and prints `OK`."
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: What actually happened, including exit codes or visible error messages.
+      placeholder: "e.g., Exits 2 with `error: unexpected key on line 3`."
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant redacted logs
+      description: Paste relevant command output or stack traces with secrets and personal data redacted. Enter `None` explicitly if no logs apply.
+      placeholder: "Paste redacted output here, or write `None`."
+      render: text
+    validations:
+      required: true

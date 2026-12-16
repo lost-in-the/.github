@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private Vulnerability Reporting
+    url: https://github.com/lost-in-the/.github/security/advisories/new
+    about: Report security vulnerabilities privately in the affected repository's Security tab first. Use this organization-level link only if the affected repository does not have private reporting enabled or the issue spans multiple repositories. Never open a public issue for a security vulnerability.
