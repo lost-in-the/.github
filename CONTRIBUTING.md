@@ -8,7 +8,7 @@ Before writing code:
 
 1. **Check local docs first.** Read the target repository's `README.md` and any local contributing instructions for build prerequisites, conventions, and test commands.
 2. **Agree on scope before nontrivial work.** For nontrivial features, behavior changes, or architectural work, open an issue first and wait for maintainer agreement on scope before implementing.
-3. **Small doc and typo fixes are welcome directly.** Small typo, wording, or documentation fixes do not require prior discussion—open a focused pull request directly.
+3. **Ordinary fixes are welcome directly.** Ordinary bug fixes and small typo, wording, or documentation fixes below that threshold do not require prior discussion—open a focused pull request directly and mark prior approval as `Not required` (linking any related bug report if one exists).
 4. **Never report security vulnerabilities publicly.** Follow [SECURITY.md](SECURITY.md) for any security-related issue.
 5. **Follow community standards.** All participation is covered by [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 
@@ -21,10 +21,10 @@ Before writing code:
 
 ## Smallest useful workflow
 
-1. For nontrivial changes, open a feature request or discussion and wait for maintainer scope agreement.
+1. For nontrivial features, behavior changes, or architectural work, open a feature request or discussion and wait for maintainer scope agreement. Ordinary bug fixes and small typo, wording, or documentation fixes below that threshold can skip this step.
 2. Create a branch from the repository's default branch and make the smallest change that solves the single problem.
 3. Run the repository's relevant checks locally and capture the exact commands and results.
-4. Open a pull request using the repository's pull request template and fill in every section accurately.
+4. Open a pull request using the repository's pull request template and fill in every section accurately (linking maintainer agreement for nontrivial work, or writing `Not required` for ordinary fixes).
 
 ### Example verification block
 

@@ -6,7 +6,7 @@ body:
       value: |
         ## Scope and prerequisites
 
-        Use this form for reproducible bugs in public `lost-in-the` repositories.
+        Use this form for reproducible bugs in `lost-in-the` repositories.
 
         - **Security issues:** Do not report vulnerabilities in a public issue. Use the affected repository's **Security** tab (**Report a vulnerability**) first, or the organization fallback linked on the issue chooser.
         - **Before opening:** Search existing issues and check the repository's own README or docs to see if the behavior is already documented or tracked.
